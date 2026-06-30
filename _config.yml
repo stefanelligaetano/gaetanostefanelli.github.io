@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Gaetano Stefanelli"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "PhD student in Economics"
+  location         : "Naples, Italy"
+  employer         : "University of Naples Federico II, Department of Economics and Statistics"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "gaetano.stefanelli@unina.it" 
 
   # Academic websites
   academia         : # URL
