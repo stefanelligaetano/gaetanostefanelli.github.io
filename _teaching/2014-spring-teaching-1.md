@@ -1,20 +1,13 @@
 ---
-title: "Teaching experience 1"
+title: "Microeconomia I"
 collection: teaching
-type: "Undergraduate course"
-permalink: /teaching/2014-spring-teaching-1
-venue: "University 1, Department"
-date: 2014-01-01
-location: "City, Country"
+type: "Corso triennale"
+permalink: /teaching/2025-microeconomia-i
+venue: "Università di Roma, Dipartimento di Economia"
+date: 2025-09-01
+location: "Roma, Italia"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
-
-Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-======
+Corso introduttivo di microeconomia per il primo anno della triennale.
+Ho seguito le esercitazioni settimanali su teoria del consumatore e
+dell'impresa.
