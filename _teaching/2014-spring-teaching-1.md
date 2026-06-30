@@ -9,5 +9,4 @@ location: "Roma, Italia"
 ---
 
 Corso introduttivo di microeconomia per il primo anno della triennale.
-Ho seguito le esercitazioni settimanali su teoria del consumatore e
-dell'impresa.
+Ho seguito le esercitazioni settimanali su teoria del consumatore e dell'impresa.
